@@ -179,7 +179,7 @@ const pieces = [
      sizes: [{l:"M",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
      photos: ["assets/camisa-claudia-01.jpeg","assets/camisa-claudia-02.jpeg","assets/camisa-claudia-03.jpeg"]  // fotos na pasta assets/
    },
-   {
+    {
      id: 19,                         // número único, sempre +1 do último
      cat: "Camisas",                // categoria (aparece na tag da foto)
      name: "Camiseta Bleed American",
@@ -188,6 +188,96 @@ const pieces = [
      comp: "",
      sizes: [{l:"G",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
      photos: ["assets/camisa-bleed-01.jpeg","assets/camisa-bleed-02.jpeg"]  // fotos na pasta assets/
+   },
+   {
+     id: 20,                         // número único, sempre +1 do último
+     cat: "Camisas",                // categoria (aparece na tag da foto)
+     name: "Camisa Brasil",
+     price: "R$ 40,00",
+     desc: "",
+     comp: "",
+     sizes: [{l:"G",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
+     photos: ["assets/camisa-brasil-01.jpeg","assets/camisa-brasil-02.jpeg","assets/camisa-brasil-03.jpeg"]  // fotos na pasta assets/
+   },
+   {
+     id: 21,                         // número único, sempre +1 do último
+     cat: "Camisas",                // categoria (aparece na tag da foto)
+     name: "Camisa Nike",
+     price: "R$ 20,00",
+     desc: "",
+     comp: "",
+     sizes: [{l:"G",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
+     photos: ["assets/camisa-nike-01.jpeg","assets/camisa-nike-02.jpeg","assets/camisa-nike-03.jpeg"]  // fotos na pasta assets/
+   },
+   {
+     id: 22,                         // número único, sempre +1 do último
+     cat: "Camisas",                // categoria (aparece na tag da foto)
+     name: "Camisa POOL Black",
+     price: "R$ 12,00",
+     desc: "",
+     comp: "",
+     sizes: [{l:"GG",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
+     photos: ["assets/camisa-black-01.jpeg","assets/camisa-black-02.jpeg","assets/camisa-black-03.jpeg"]  // fotos na pasta assets/
+   },
+     {
+     id: 23,                         // número único, sempre +1 do último
+     cat: "Camisas",                // categoria (aparece na tag da foto)
+     name: "Camisa Random B&W",
+     price: "R$ 8,00",
+     desc: "",
+     comp: "",
+     sizes: [{l:"GG",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
+     photos: ["assets/camisa-random-pb-01.jpeg","assets/camisa-random-pb-02.jpeg","assets/camisa-random-pb-03.jpeg"]  // fotos na pasta assets/
+   },
+   {
+     id: 24,                         // número único, sempre +1 do último
+     cat: "Camisas",                // categoria (aparece na tag da foto)
+     name: "Regata Cinza",
+     price: "R$ 15,00",
+     desc: "",
+     comp: "",
+     sizes: [{l:"G",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
+     photos: ["assets/camisa-regata-01.jpeg","assets/camisa-regata-02.jpeg","assets/camisa-regata-03.jpeg"]  // fotos na pasta assets/
+   },
+   {
+     id: 25,                         // número único, sempre +1 do último
+     cat: "Camisas",                // categoria (aparece na tag da foto)
+     name: "Blusa De Frio DUDALINA",
+     price: "R$ 25,00",
+     desc: "",
+     comp: "",
+     sizes: [{l:"M",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
+     photos: ["assets/camisa-dudalina-01.jpeg","assets/camisa-dudalina-02.jpeg","assets/camisa-dudalina-03.jpeg"]  // fotos na pasta assets/
+   },
+    {
+     id: 26,                         // número único, sempre +1 do último
+     cat: "Camisas",                // categoria (aparece na tag da foto)
+     name: "Cropped De Brilho SHEIN",
+     price: "R$ 25,00",
+     desc: "",
+     comp: "",
+     sizes: [{l:"M",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
+     photos: ["assets/cropped-shein-01.jpeg","assets/cropped-shein-02.jpeg"]  // fotos na pasta assets/
+   },
+   {
+     id: 27,                         // número único, sempre +1 do último
+     cat: "Camisas",                // categoria (aparece na tag da foto)
+     name: "Cropped Marisa",
+     price: "R$ 8,00",
+     desc: "",
+     comp: "",
+     sizes: [{l:"TAMANHO 40",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
+     photos: ["assets/cropped-marisa-01.jpeg","assets/cropped-marisa-02.jpeg"]  // fotos na pasta assets/
+   },
+    {
+     id: 28,                         // número único, sempre +1 do último
+     cat: "Camisas",                // categoria (aparece na tag da foto)
+     name: "Saia Fashion Jeans",
+     price: "R$ 35,00",
+     desc: "",
+     comp: "",
+     sizes: [{l:"TAMANHO 36",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
+     photos: ["assets/saia-fashion-01.jpeg","assets/saia-fashion-02.jpeg","assets/saia-fashion-03.jpeg"]  // fotos na pasta assets/
    },
 ];
 
